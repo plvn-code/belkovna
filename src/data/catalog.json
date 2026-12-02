@@ -1,0 +1,1207 @@
+{
+ "products": [
+  {
+   "slug": "puhovik-s-poyasom-merinos",
+   "cat": "outer",
+   "fabric": "membrane",
+   "name": {
+    "ru": "Пуховик с поясом на утеплителе из мериноса"
+   },
+   "price": 49990,
+   "old": 71100,
+   "sale": true,
+   "parts": [],
+   "sizes": [
+    "Стандарт"
+   ],
+   "lead": {
+    "ru": "Пуховик в 7 цветах: мембранная ткань защищает от влаги и холода, утеплитель из шерсти мериноса, капюшон отстёгивается, пояс на талии. Зима, до −20…−25 °C."
+   },
+   "details": [
+    {
+     "ru": "Стандарт — подходит до 50 размера включительно"
+    },
+    {
+     "ru": "Рост модели 170 см"
+    },
+    {
+     "ru": "Можно стирать в машинке"
+    },
+    {
+     "ru": "Ликвидация: 49 990 вместо 71 100 ₸"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чёрный"
+     },
+     "hex": "#151515",
+     "photos": [
+      "DfnDhd8t-H3_f2",
+      "DfnDhd8t-H3_f0",
+      "DfnDhd8t-H3_f6",
+      "DfnDhd8t-H3_f8",
+      "Df84JfHjcuP_5"
+     ]
+    },
+    {
+     "id": "lime",
+     "name": {
+      "ru": "Лайм"
+     },
+     "hex": "#c2c51a",
+     "photos": [
+      "Df84JfHjcuP_4",
+      "Dftb_hBND2L_f8"
+     ]
+    },
+    {
+     "id": "butter",
+     "name": {
+      "ru": "Сливочно-жёлтый"
+     },
+     "hex": "#efe07a",
+     "photos": [
+      "Df84JfHjcuP_3",
+      "Dftb_hBND2L_f1"
+     ]
+    },
+    {
+     "id": "pink",
+     "name": {
+      "ru": "Розовый"
+     },
+     "hex": "#ef9cc3",
+     "photos": [
+      "Df84JfHjcuP_6",
+      "Df84JfHjcuP_7",
+      "Dftb_hBND2L_f2"
+     ]
+    },
+    {
+     "id": "salmon",
+     "name": {
+      "ru": "Пудрово-розовый"
+     },
+     "hex": "#e9a59a",
+     "photos": [
+      "Df84JfHjcuP_0",
+      "Dftb_hBND2L_f5"
+     ]
+    },
+    {
+     "id": "rust",
+     "name": {
+      "ru": "Терракотовый"
+     },
+     "hex": "#a4521f",
+     "photos": [
+      "Df84JfHjcuP_1",
+      "Dftb_hBND2L_f6"
+     ]
+    },
+    {
+     "id": "khaki",
+     "name": {
+      "ru": "Хаки"
+     },
+     "hex": "#4b4a39",
+     "photos": [
+      "Df84JfHjcuP_2",
+      "Dftb_hBND2L_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "DfnDhd8t-H3_f2",
+    "DfnDhd8t-H3_f0",
+    "DfnDhd8t-H3_f6",
+    "DfnDhd8t-H3_f8",
+    "Df84JfHjcuP_5",
+    "Df84JfHjcuP_4",
+    "Dftb_hBND2L_f8",
+    "Df84JfHjcuP_3",
+    "Dftb_hBND2L_f1",
+    "Df84JfHjcuP_6",
+    "Df84JfHjcuP_7",
+    "Dftb_hBND2L_f2",
+    "Df84JfHjcuP_0",
+    "Dftb_hBND2L_f5",
+    "Df84JfHjcuP_1",
+    "Dftb_hBND2L_f6",
+    "Df84JfHjcuP_2",
+    "Dftb_hBND2L_f3"
+   ],
+   "source": "DfnDhd8t-H3",
+   "date": "2026-11-19",
+   "isNew": true
+  },
+  {
+   "slug": "puhovik-udlinennyi",
+   "cat": "outer",
+   "fabric": "membrane",
+   "name": {
+    "ru": "Удлинённый пуховик с ровным низом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Стандарт"
+   ],
+   "lead": {
+    "ru": "Удлинённый пуховик с ровным низом: мембранная ткань, не пропускающая влагу и воздух, утеплитель из шерсти мериноса — овчина. Капюшон отстёгивается. Зима до −25 °C."
+   },
+   "details": [
+    {
+     "ru": "Доступен в 7 цветах"
+    },
+    {
+     "ru": "Легко стирается в машинке"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чёрный"
+     },
+     "hex": "#191919",
+     "photos": [
+      "DfhsRN6N2tT_f5",
+      "DfhsRN6N2tT_f6"
+     ]
+    },
+    {
+     "id": "salmon",
+     "name": {
+      "ru": "Пудрово-розовый"
+     },
+     "hex": "#e7a294",
+     "photos": [
+      "DfhsRN6N2tT_f1"
+     ]
+    },
+    {
+     "id": "yellow",
+     "name": {
+      "ru": "Жёлтый"
+     },
+     "hex": "#e8d93b",
+     "photos": [
+      "DfhsRN6N2tT_f2"
+     ]
+    },
+    {
+     "id": "rust",
+     "name": {
+      "ru": "Терракотовый"
+     },
+     "hex": "#9b4c20",
+     "photos": [
+      "DfhsRN6N2tT_f3"
+     ]
+    },
+    {
+     "id": "pink",
+     "name": {
+      "ru": "Розовый"
+     },
+     "hex": "#ea8fbe",
+     "photos": [
+      "DfhsRN6N2tT_f4"
+     ]
+    }
+   ],
+   "photos": [
+    "DfhsRN6N2tT_f5",
+    "DfhsRN6N2tT_f6",
+    "DfhsRN6N2tT_f1",
+    "DfhsRN6N2tT_f2",
+    "DfhsRN6N2tT_f3",
+    "DfhsRN6N2tT_f4"
+   ],
+   "source": "DfhsRN6N2tT",
+   "date": "2026-11-14",
+   "isNew": false
+  },
+  {
+   "slug": "puhovik-trench",
+   "cat": "outer",
+   "fabric": "membrane",
+   "name": {
+    "ru": "Пуховик-тренч с поясом"
+   },
+   "price": 69990,
+   "old": 92000,
+   "sale": true,
+   "parts": [],
+   "sizes": [
+    "Стандарт"
+   ],
+   "lead": {
+    "ru": "Длинный пуховик силуэта тренч с поясом и вышитым монограммой капюшоном — новинка ликвидационной коллекции."
+   },
+   "details": [
+    {
+     "ru": "Ликвидация: 69 990 вместо 92 000 ₸"
+    }
+   ],
+   "colors": [
+    {
+     "id": "cream",
+     "name": {
+      "ru": "Сливочный"
+     },
+     "hex": "#e6d7bb",
+     "photos": [
+      "Df7ZqSltt_g_f3",
+      "Df7ZqSltt_g_f4"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#3a2a24",
+     "photos": [
+      "Df7ZqSltt_g_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "Df7ZqSltt_g_f3",
+    "Df7ZqSltt_g_f4",
+    "Df7ZqSltt_g_f6"
+   ],
+   "source": "Df7ZqSltt_g",
+   "date": "2026-11-21",
+   "isNew": true
+  },
+  {
+   "slug": "puhovik-alpoluks",
+   "cat": "outer",
+   "fabric": "membrane",
+   "name": {
+    "ru": "Пуховик на альполюксе"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Стандарт"
+   ],
+   "lead": {
+    "ru": "Пуховик на утеплителе из альполюкса — шерсти мериноса. Выдерживает до −20…−25 °C, пояс с карабином, капюшон в комплекте, можно стирать в машинке."
+   },
+   "details": [
+    {
+     "ru": "Ограниченное количество"
+    }
+   ],
+   "colors": [
+    {
+     "id": "butter",
+     "name": {
+      "ru": "Сливочно-жёлтый"
+     },
+     "hex": "#efe07a",
+     "photos": [
+      "DfXDGtItTD5_f1",
+      "DfXDGtItTD5_f2",
+      "DfXDGtItTD5_f6",
+      "DfXDGtItTD5_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DfXDGtItTD5_f1",
+    "DfXDGtItTD5_f2",
+    "DfXDGtItTD5_f6",
+    "DfXDGtItTD5_f8"
+   ],
+   "source": "DfUWYInNlBL",
+   "date": "2026-11-05",
+   "isNew": false
+  },
+  {
+   "slug": "palto-oversize-stoika",
+   "cat": "outer",
+   "fabric": "wool",
+   "name": {
+    "ru": "Пальто oversize с воротником-стойкой"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Стандарт"
+   ],
+   "lead": {
+    "ru": "Силуэт oversize со спущенной линией плеча, высокий воротник-стойка, асимметричная застёжка на пуговицы и широкие рукава. Длина миди, вместительные карманы и съёмный пояс."
+   },
+   "details": [
+    {
+     "ru": "Цвета: чёрный, шоколад"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#3b2620",
+     "photos": [
+      "Dfl4umoN-72_f6",
+      "Dfl4umoN-72_f7",
+      "Dfl4umoN-72_f3",
+      "Dfl4umoN-72_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "Dfl4umoN-72_f6",
+    "Dfl4umoN-72_f7",
+    "Dfl4umoN-72_f3",
+    "Dfl4umoN-72_f9"
+   ],
+   "source": "DeZPyMRTdG7",
+   "date": "2026-10-11",
+   "isNew": false
+  },
+  {
+   "slug": "trench",
+   "cat": "outer",
+   "fabric": "wool",
+   "name": {
+    "ru": "Тренч"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Стандарт"
+   ],
+   "lead": {
+    "ru": "Свободный тренч длины миди — в бежевом, тёмно-синем и джинсовом цвете."
+   },
+   "details": [
+    {
+     "ru": "Цвета: бежевый, тёмно-синий, джинса"
+    }
+   ],
+   "colors": [
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Бежевый"
+     },
+     "hex": "#c8a982",
+     "photos": [
+      "DeElX6sz0Kg_f1",
+      "DeElX6sz0Kg_f6",
+      "DeElX6sz0Kg_f2",
+      "DeElX6sz0Kg_f8"
+     ]
+    },
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Тёмно-синий"
+     },
+     "hex": "#1f2533",
+     "photos": [
+      "DeElX6sz0Kg_f4"
+     ]
+    }
+   ],
+   "photos": [
+    "DeElX6sz0Kg_f1",
+    "DeElX6sz0Kg_f6",
+    "DeElX6sz0Kg_f2",
+    "DeElX6sz0Kg_f8",
+    "DeElX6sz0Kg_f4"
+   ],
+   "source": "DeElX6sz0Kg",
+   "date": "2026-10-03",
+   "isNew": false
+  },
+  {
+   "slug": "kardigan-teddy",
+   "cat": "outer",
+   "fabric": "teddy",
+   "name": {
+    "ru": "Кардиган тедди на флисе с капюшоном"
+   },
+   "price": 28500,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "Стандарт"
+   ],
+   "lead": {
+    "ru": "Тёплый кардиган из меха-тедди на флисе с капюшоном и накладными карманами."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чёрный"
+     },
+     "hex": "#1d1d1f",
+     "photos": [
+      "Dd_llURtFWp_f4",
+      "Dd_llURtFWp_f5",
+      "Dd_llURtFWp_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "Dd_llURtFWp_f4",
+    "Dd_llURtFWp_f5",
+    "Dd_llURtFWp_f6"
+   ],
+   "source": "Dd_llURtFWp",
+   "date": "2026-09-30",
+   "isNew": false
+  },
+  {
+   "slug": "plate-viskoznyi-shelk",
+   "cat": "dresses",
+   "fabric": "viscose_silk",
+   "name": {
+    "ru": "Платье из вискозного шёлка с оборками"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "lead": {
+    "ru": "Платье миди из вискозного шёлка с воротником-стойкой, оборками на плечах и поясом. Доступно в шоуруме в Алматы и на заказ."
+   },
+   "details": [
+    {
+     "ru": "3 цвета: голубой, кремовый, лайм"
+    },
+    {
+     "ru": "Рассрочка Kaspi 0-0-24"
+    }
+   ],
+   "colors": [
+    {
+     "id": "lime",
+     "name": {
+      "ru": "Лайм с узором"
+     },
+     "hex": "#7f7a22",
+     "photos": [
+      "DfaBKhktVFn_f0",
+      "DfaBKhktVFn_f2",
+      "DfaBKhktVFn_f4",
+      "DfsGV3Tt21y_f6",
+      "DfsGV3Tt21y_f2"
+     ]
+    }
+   ],
+   "photos": [
+    "DfaBKhktVFn_f0",
+    "DfaBKhktVFn_f2",
+    "DfaBKhktVFn_f4",
+    "DfsGV3Tt21y_f6",
+    "DfsGV3Tt21y_f2"
+   ],
+   "source": "DfsGV3Tt21y",
+   "date": "2026-11-15",
+   "isNew": true
+  },
+  {
+   "slug": "plate-kostyumnoe-siluet",
+   "cat": "dresses",
+   "fabric": "suit",
+   "name": {
+    "ru": "Силуэтное платье из костюмной ткани"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Платье-бестселлер из костюмной ткани: прилегающий силуэт, объёмное плечо, длина миди."
+   },
+   "details": [
+    {
+     "ru": "Доступно в 3-х цветах"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чёрный"
+     },
+     "hex": "#121212",
+     "photos": [
+      "DfjGwHyhW-I_f5",
+      "DfjGwHyhW-I_f0",
+      "DfjGwHyhW-I_f6",
+      "DfjGwHyhW-I_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DfjGwHyhW-I_f5",
+    "DfjGwHyhW-I_f0",
+    "DfjGwHyhW-I_f6",
+    "DfjGwHyhW-I_f1"
+   ],
+   "source": "DfjGwHyhW-I",
+   "date": "2026-11-12",
+   "isNew": false
+  },
+  {
+   "slug": "plate-kostyumnoe-klesh",
+   "cat": "dresses",
+   "fabric": "suit",
+   "name": {
+    "ru": "Платье из костюмной ткани с расклешённой юбкой"
+   },
+   "price": 28000,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "lead": {
+    "ru": "Платье с приталенным лифом и расклешённой юбкой миди из костюмной ткани."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "olive",
+     "name": {
+      "ru": "Оливковый"
+     },
+     "hex": "#5f6a24",
+     "photos": [
+      "DePY5MDNqXW_f5",
+      "DePY5MDNqXW_f2",
+      "DePY5MDNqXW_f3",
+      "DePY5MDNqXW_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DePY5MDNqXW_f5",
+    "DePY5MDNqXW_f2",
+    "DePY5MDNqXW_f3",
+    "DePY5MDNqXW_f8"
+   ],
+   "source": "DePY5MDNqXW",
+   "date": "2026-10-08",
+   "isNew": false
+  },
+  {
+   "slug": "plate-kupra-shelk",
+   "cat": "dresses",
+   "fabric": "cupro_silk",
+   "name": {
+    "ru": "Платье-рубашка из купры-шёлка"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "lead": {
+    "ru": "Наш бестселлер — платье-рубашка из премиальной купры-шёлка с цветочным принтом и поясом на талии."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "navy",
+     "name": {
+      "ru": "Синий с цветами"
+     },
+     "hex": "#25305a",
+     "photos": [
+      "DfcgLkWtZ61_f5",
+      "DfcgLkWtZ61_f2",
+      "DfcgLkWtZ61_f6",
+      "DeduofltybT_f6",
+      "DeduofltybT_f1"
+     ]
+    }
+   ],
+   "photos": [
+    "DfcgLkWtZ61_f5",
+    "DfcgLkWtZ61_f2",
+    "DfcgLkWtZ61_f6",
+    "DeduofltybT_f6",
+    "DeduofltybT_f1"
+   ],
+   "source": "DeduofltybT",
+   "date": "2026-10-14",
+   "isNew": false
+  },
+  {
+   "slug": "zhaket-zhakkard-bryuki",
+   "cat": "sets",
+   "fabric": "jacquard",
+   "name": {
+    "ru": "Жакет из жаккарда и брюки из тонкой джинсы"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "lead": {
+    "ru": "Жакет из мягкого жаккарда с асимметричным низом и широкие брюки из тонкой джинсы — в кремовом цвете."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "cream",
+     "name": {
+      "ru": "Кремовый"
+     },
+     "hex": "#ebe4d4",
+     "photos": [
+      "DfhHNBctE42_f3",
+      "DfhHNBctE42_f6",
+      "DfhHNBctE42_f0",
+      "DfhHNBctE42_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DfhHNBctE42_f3",
+    "DfhHNBctE42_f6",
+    "DfhHNBctE42_f0",
+    "DfhHNBctE42_f9"
+   ],
+   "source": "DfhHNBctE42",
+   "date": "2026-11-14",
+   "isNew": false
+  },
+  {
+   "slug": "zhaket-buklirovannyi",
+   "cat": "sets",
+   "fabric": "boucle",
+   "name": {
+    "ru": "Жакет из буклированной ткани"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "lead": {
+    "ru": "Приталенный жакет из фактурной буклированной ткани, без подклада."
+   },
+   "details": [
+    {
+     "ru": "Без подклада"
+    }
+   ],
+   "colors": [
+    {
+     "id": "grey",
+     "name": {
+      "ru": "Серый меланж"
+     },
+     "hex": "#8d96a6",
+     "photos": [
+      "DfOzirntPgo_f0",
+      "DfOzirntPgo_f2",
+      "DfOzirntPgo_f4",
+      "DfOzirntPgo_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DfOzirntPgo_f0",
+    "DfOzirntPgo_f2",
+    "DfOzirntPgo_f4",
+    "DfOzirntPgo_f8"
+   ],
+   "source": "DfOzirntPgo",
+   "date": "2026-11-03",
+   "isNew": false
+  },
+  {
+   "slug": "zhaket-trikotazh-yubka",
+   "cat": "sets",
+   "fabric": "jacquard",
+   "name": {
+    "ru": "Жакет из жаккардового трикотажа и юбка"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "lead": {
+    "ru": "Жакет из мягкого фактурного трикотажа с жаккардовым узором и юбка макси в тон."
+   },
+   "details": [
+    {
+     "ru": "Жакет и юбка — S/2XL"
+    }
+   ],
+   "colors": [
+    {
+     "id": "cream",
+     "name": {
+      "ru": "Сливочный"
+     },
+     "hex": "#e8dfc9",
+     "photos": [
+      "DeBXYr5Tq1i_f6",
+      "DeBXYr5Tq1i_f7",
+      "DeBXYr5Tq1i_f2",
+      "DeBXYr5Tq1i_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "DeBXYr5Tq1i_f6",
+    "DeBXYr5Tq1i_f7",
+    "DeBXYr5Tq1i_f2",
+    "DeBXYr5Tq1i_f3"
+   ],
+   "source": "DeBXYr5Tq1i",
+   "date": "2026-10-02",
+   "isNew": false
+  },
+  {
+   "slug": "komplekt-longsliv-yubka",
+   "cat": "sets",
+   "fabric": "knit",
+   "name": {
+    "ru": "Комплект: лонгслив и юбка"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "lead": {
+    "ru": "Осенний комплект — мятный лонгслив и фактурная юбка макси. Можно приобрести по отдельности."
+   },
+   "details": [
+    {
+     "ru": "Можно купить по отдельности"
+    }
+   ],
+   "colors": [
+    {
+     "id": "mint",
+     "name": {
+      "ru": "Мятный и кремовый"
+     },
+     "hex": "#a9cfae",
+     "photos": [
+      "DebiJGPtPkM_f5",
+      "DebiJGPtPkM_f6",
+      "DebiJGPtPkM_f2",
+      "DebiJGPtPkM_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DebiJGPtPkM_f5",
+    "DebiJGPtPkM_f6",
+    "DebiJGPtPkM_f2",
+    "DebiJGPtPkM_f8"
+   ],
+   "source": "DebiJGPtPkM",
+   "date": "2026-10-14",
+   "isNew": false
+  },
+  {
+   "slug": "longsliv-bryuki-strelki",
+   "cat": "sets",
+   "fabric": "knit",
+   "name": {
+    "ru": "Лонгслив и трикотажные брюки со стрелками"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "id": "top",
+     "name": {
+      "ru": "Лонгслив"
+     },
+     "price": 18000,
+     "old": null,
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+     ]
+    },
+    {
+     "id": "pants",
+     "name": {
+      "ru": "Брюки со стрелками"
+     },
+     "price": 20500,
+     "old": null,
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+     ]
+    }
+   ],
+   "sizes": [],
+   "lead": {
+    "ru": "Базовые трикотажные брюки со стрелками и лонгслив в новом фисташковом цвете."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "pistachio",
+     "name": {
+      "ru": "Фисташковый и чёрный"
+     },
+     "hex": "#9fc79c",
+     "photos": [
+      "DeCG4XOTZAM_f3",
+      "DeCG4XOTZAM_f5",
+      "DeCG4XOTZAM_f0"
+     ]
+    }
+   ],
+   "photos": [
+    "DeCG4XOTZAM_f3",
+    "DeCG4XOTZAM_f5",
+    "DeCG4XOTZAM_f0"
+   ],
+   "source": "DeCG4XOTZAM",
+   "date": "2026-10-02",
+   "isNew": false
+  },
+  {
+   "slug": "longsliv-bryuki-mokko",
+   "cat": "sets",
+   "fabric": "knit",
+   "name": {
+    "ru": "Лонгслив и брюки из трикотажа"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [
+    {
+     "id": "top",
+     "name": {
+      "ru": "Лонгслив"
+     },
+     "price": 18000,
+     "old": null,
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+     ]
+    },
+    {
+     "id": "pants",
+     "name": {
+      "ru": "Брюки"
+     },
+     "price": 21500,
+     "old": null,
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+     ]
+    }
+   ],
+   "sizes": [],
+   "lead": {
+    "ru": "Лонгслив из шикарного приятного трикотажа и широкие брюки цвета мокко."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочный и мокко"
+     },
+     "hex": "#e9e3d8",
+     "photos": [
+      "Dd_lG69tgMd_f5",
+      "Dd_lG69tgMd_f1",
+      "Dd_lG69tgMd_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "Dd_lG69tgMd_f5",
+    "Dd_lG69tgMd_f1",
+    "Dd_lG69tgMd_f6"
+   ],
+   "source": "Dd_lG69tgMd",
+   "date": "2026-09-30",
+   "isNew": false
+  },
+  {
+   "slug": "dzhoggery-tolstovka",
+   "cat": "sets",
+   "fabric": "knit",
+   "name": {
+    "ru": "Джоггеры и толстовка из трикотажа"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "lead": {
+    "ru": "Трикотажная толстовка на молнии и джоггеры в глубоком шоколадном цвете."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#3c2626",
+     "photos": [
+      "DeLjt-qT6dv_f3",
+      "DeLjt-qT6dv_f7",
+      "DeLjt-qT6dv_f1",
+      "DeLjt-qT6dv_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DeLjt-qT6dv_f3",
+    "DeLjt-qT6dv_f7",
+    "DeLjt-qT6dv_f1",
+    "DeLjt-qT6dv_f8"
+   ],
+   "source": "DeLjt-qT6dv",
+   "date": "2026-10-06",
+   "isNew": false
+  }
+ ],
+ "fabrics": {
+  "membrane": {
+   "ru": "Мембрана и утеплитель из мериноса"
+  },
+  "wool": {
+   "ru": "Пальтовая ткань"
+  },
+  "teddy": {
+   "ru": "Тедди на флисе"
+  },
+  "viscose_silk": {
+   "ru": "Вискозный шёлк"
+  },
+  "cupro_silk": {
+   "ru": "Купра-шёлк"
+  },
+  "suit": {
+   "ru": "Костюмная ткань"
+  },
+  "jacquard": {
+   "ru": "Жаккард"
+  },
+  "boucle": {
+   "ru": "Буклированная ткань"
+  },
+  "knit": {
+   "ru": "Трикотаж"
+  }
+ },
+ "cats": [
+  {
+   "id": "outer",
+   "name": {
+    "ru": "Пуховики и пальто"
+   },
+   "lead": {
+    "ru": "Утеплитель из шерсти мериноса"
+   },
+   "cover": "Df84JfHjcuP_4"
+  },
+  {
+   "id": "dresses",
+   "name": {
+    "ru": "Платья"
+   },
+   "lead": {
+    "ru": "Вискозный шёлк, купра, костюмная ткань"
+   },
+   "cover": "DfaBKhktVFn_f0"
+  },
+  {
+   "id": "sets",
+   "name": {
+    "ru": "Костюмы и комплекты"
+   },
+   "lead": {
+    "ru": "Жаккард, трикотаж, джинса"
+   },
+   "cover": "DfhHNBctE42_f3"
+  }
+ ],
+ "ed": {
+  "Df84JfHjcuP_4": [
+   1400,
+   1867
+  ],
+  "DfnDhd8t-H3_f2": [
+   720,
+   1280
+  ],
+  "Df84JfHjcuP_0": [
+   1400,
+   1867
+  ],
+  "DfaBKhktVFn_f0": [
+   720,
+   1280
+  ],
+  "DfjGwHyhW-I_f5": [
+   720,
+   1280
+  ],
+  "DfcgLkWtZ61_f5": [
+   720,
+   1280
+  ],
+  "Dfl4umoN-72_f6": [
+   720,
+   1280
+  ],
+  "DeElX6sz0Kg_f1": [
+   720,
+   1280
+  ],
+  "DeZPyMRTdG7_f4": [
+   720,
+   1280
+  ],
+  "DfhsRN6N2tT_f0": [
+   720,
+   1280
+  ],
+  "DfhsRN6N2tT_f2": [
+   720,
+   1280
+  ],
+  "DeZPyMRTdG7_f0": [
+   720,
+   1280
+  ],
+  "DePY5MDNqXW_f0": [
+   720,
+   1280
+  ],
+  "DfnDhd8t-H3_f6": [
+   720,
+   1280
+  ],
+  "DfhHNBctE42_f3": [
+   720,
+   1280
+  ],
+  "DePY5MDNqXW_f5": [
+   720,
+   1280
+  ],
+  "DfOzirntPgo_f4": [
+   720,
+   1280
+  ],
+  "Df84JfHjcuP_3": [
+   1400,
+   1867
+  ],
+  "DfsGV3Tt21y_f0": [
+   720,
+   1280
+  ]
+ }
+}
