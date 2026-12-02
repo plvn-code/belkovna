@@ -2841,7 +2841,7 @@ html:has(.hdr:not(.is-hidden)) .cat-bar {
 .menu-logo {
   font-size: 30px;
 }
-.ftr-logo {
+.ftr-logo:not(.logo-text) {
   font-size: clamp(64px, 14vw, 140px) !important;
   letter-spacing: 0 !important;
 }
