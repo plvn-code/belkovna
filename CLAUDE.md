@@ -4,7 +4,7 @@ Client: Instagram @belkovna_kz («BЭLKOVNA», 418K). Bio: «Одежда, в к
 пошив из Казахстана XS/XL · Алматы — Ауэзова, 129 · KASPI QR», WhatsApp +7 777 244 76 36. Showroom daily 10:00–20:00,
 online & offline, Kaspi 0-0-24 on promo days, November = liquidation of the autumn–winter collection (old prices shown
 struck through). Pop-up exhibitions in Астана/Актау/Атырау. Brief 2026-12-02: white onebyone.ua style, photos from the
-last ~3 months. Site: **Russian only**, ₸. Port **3068**, Chrome. Folder `~/Desktop/belkovna`. Not on GitHub/Vercel yet.
+last ~3 months. Site: **Russian only**, ₸. Port **3068**, Chrome. Folder `~/Desktop/belkovna`. GitHub **plvn-code/belkovna** (public, `~/.local/bin/gh`). Vercel: vladgogal account, project **belkovna-kz** → https://belkovna-kz.vercel.app (framework nextjs, SSO off, env NEXT_PUBLIC_SITE_URL). Deploy: `vercel --global-config ~/.vercel-crm deploy --prod --yes` (or `~/Desktop/_ig/ship.sh <folder> belkovna belkovna-kz`); if the domain doesn't move, `vercel --global-config ~/.vercel-crm alias set <deployment url> belkovna-kz.vercel.app`. CLI deploys only; noindex until launch. Commit + push + deploy after each finished task.
 
 
 **Talk to the user in Russian.** The client section at the top of this file says who the client is, the languages and
